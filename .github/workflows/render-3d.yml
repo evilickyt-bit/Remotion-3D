@@ -1,0 +1,30 @@
+name: Render Remotion 3D Video
+
+on:
+  workflow_dispatch:
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar proyecto
+        uses: actions/checkout@v4
+
+      - name: Instalar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Instalar dependencias
+        working-directory: remotion-3d
+        run: npm install --legacy-peer-deps
+
+      - name: Renderizar MP4 3D
+        working-directory: remotion-3d
+        run: npm run render
+
+      - name: Subir video final
+        uses: actions/upload-artifact@v4
+        with:
+          name: conectame-el-alma-3d
+          path: remotion-3d/out/conectame-el-alma-3d.mp4
