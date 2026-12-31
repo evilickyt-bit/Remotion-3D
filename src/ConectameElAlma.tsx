@@ -17,9 +17,11 @@ import {SceneCanvas} from './components/SceneCanvas';
 
 /**
  * Main 9:16 Remotion composition for "Conéctame el Alma" · 4tech.
- * Set `ENABLE_AUDIO` to true once public/audio/escena1.mp3 is present.
+ * `ENABLE_AUDIO` stays false while public/audio/escena1.mp3 is not in the
+ * repo: referencing a missing static file breaks the render (404 in CI).
+ * Add the mp3 at public/audio/escena1.mp3 and set this to true to enable it.
  */
-const ENABLE_AUDIO = true;
+const ENABLE_AUDIO = false;
 
 export const ConectameElAlma: React.FC = () => {
   const frame = useCurrentFrame();
