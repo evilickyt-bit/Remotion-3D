@@ -7,7 +7,7 @@
     "dev": "remotion studio",
     "studio": "remotion studio",
     "build": "remotion render ConectameElAlma out/conectame-el-alma-3d.mp4",
-    "render": "remotion render ConectameElAlma out/conectame-el-alma-3d.mp4 --codec=h264 --gl=swangle",
+    "render": "remotion render src/index.ts ConectameElAlma out/conectame-el-alma-3d.mp4 --codec=h264 --gl=swangle",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
