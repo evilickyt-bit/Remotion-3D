@@ -16,15 +16,13 @@ jobs:
           node-version: 20
 
       - name: Instalar dependencias
-        working-directory: remotion-3d
         run: npm install --legacy-peer-deps
 
       - name: Renderizar MP4 3D
-        working-directory: remotion-3d
         run: npm run render
 
       - name: Subir video final
         uses: actions/upload-artifact@v4
         with:
           name: conectame-el-alma-3d
-          path: remotion-3d/out/conectame-el-alma-3d.mp4
+          path: out/conectame-el-alma-3d.mp4
