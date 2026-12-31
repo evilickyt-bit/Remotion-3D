@@ -1,0 +1,28 @@
+{
+  "name": "conectame-el-alma-3d",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Remotion + React Three Fiber (Three.js) 9:16 3D video for Conéctame el Alma - 4tech",
+  "scripts": {
+    "dev": "remotion studio",
+    "studio": "remotion studio",
+    "build": "remotion render ConectameElAlma out/conectame-el-alma-3d.mp4",
+    "render": "remotion render ConectameElAlma out/conectame-el-alma-3d.mp4 --codec=h264 --gl=swangle",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@react-three/fiber": "^8.17.10",
+    "@remotion/cli": "^4.0.242",
+    "@remotion/three": "^4.0.242",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.242",
+    "three": "^0.169.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@types/three": "^0.169.0",
+    "typescript": "^5.7.2"
+  }
+}
